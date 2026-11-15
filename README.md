@@ -16,7 +16,7 @@
 
 ## About Me
 
-I'm a **data analyst** and **MSc (Tech) candidate in Data Analytics** at the **University of Turku**, Finland, named to the Dean's Honour List for 2025–2026. I have close to two years of professional experience building **data pipelines, warehousing and event instrumentation** for organisations in the UK and Bangladesh.
+I'm a **data analyst** and **MSc (Tech) candidate in Data Analytics** at the **University of Turku**, Finland, named to the Dean's Honour List for 2025–2026. I have close to two years of professional experience building **data pipelines, warehousing and event instrumentation** as a contract data analyst.
 
 I build end-to-end systems: **local-LLM agents with retrieval and grounded, citation-checked answers**, **real-time computer vision** on a single consumer GPU, **ECG/PPG bio-signal processing and synthesis**, and the **data pipelines and APIs** underneath them. I've authored a **peer-reviewed IEEE paper**, and my master's thesis is a pipeline for generating **realistic synthetic image datasets**.
 
