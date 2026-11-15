@@ -125,31 +125,10 @@ I benchmarked several supervised learning models on a shared dataset with a comm
 
 ---
 
-## Experience
-
-| Role | Organisation | Period |
-| :-- | :-- | :-- |
-| **Data Analyst** (contract) | Bismo Technologies Ltd., Dhaka | Oct 2024 – Jun 2025 |
-| **Data Analyst** (contract) | Marketingo Bangladesh, Dhaka | May 2024 – May 2025 |
-| **Data Analytics & MarTech Strategist** | Growth and Analytics, London (remote) | Sep 2023 – Apr 2024 |
-
-<details>
-<summary><b>Highlights</b></summary>
-<br/>
-
-- Built data pipelines and warehousing for newly introduced internal systems, and ran self-hosted and cloud analytics stacks for privacy-sensitive data.
-- Designed analytics and marketing-technology instrumentation for new clients, and built the analytics layer for a cross-team mobile product.
-- Analysed large survey datasets for a multi-partner research programme and turned the statistics into written recommendations.
-- Wrote measurement plans for international clients, including custom event schemas and tag implementation, and ran product, cohort and marketing analyses.
-
-</details>
-
----
-
 ## Education
 
 🎓 **MSc (Tech), Information and Communication Technology: Data Analytics**, University of Turku, Finland *(2025 – expected 2027)*
-Dean's Honour List 2025–2026 · Minor in Health Technology and Wearables
+Dean's Honour List 2025–2026 · Thematic module in Health Technology
 
 🎓 **BSc, Computer Science and Engineering**, BRAC University, Dhaka, Bangladesh *(2019 – 2022)*
 
@@ -167,24 +146,11 @@ Dean's Honour List 2025–2026 · Minor in Health Technology and Wearables
   </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.dev/api/card?username=SCP619&bg=030712&title_color=10B981&text=94A3B8&icon_color=34D399&border_color=0D9488">
     <source media="(prefers-color-scheme: light)" srcset="https://ghstats.dev/api/card?username=SCP619&bg=FFFFFF&title_color=0D9488&text=475569&icon_color=10B981&border_color=E2E8F0">
     <img alt="GitHub stats" src="https://ghstats.dev/api/card?username=SCP619&bg=030712&title_color=10B981&text=94A3B8&icon_color=34D399&border_color=0D9488" width="48%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.dev/api/langs?username=SCP619&layout=grid&bg=030712&title_color=10B981&text=94A3B8&icon_color=34D399&border_color=0D9488">
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.dev/api/langs?username=SCP619&layout=grid&bg=FFFFFF&title_color=0D9488&text=475569&icon_color=10B981&border_color=E2E8F0">
-    <img alt="Top languages" src="https://ghstats.dev/api/langs?username=SCP619&layout=grid&bg=030712&title_color=10B981&text=94A3B8&icon_color=34D399&border_color=0D9488" width="48%" />
-  </picture>
-</p>
-
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SCP619&theme=dark&background=030712&stroke=0D9488&ring=10B981&fire=34D399&currStreakNum=10B981&currStreakLabel=94A3B8&sideNums=94A3B8&sideLabels=94A3B8&dates=6B7280">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=SCP619&theme=light&background=FFFFFF&stroke=E2E8F0&ring=0D9488&fire=10B981&currStreakNum=0D9488&currStreakLabel=475569&sideNums=475569&sideLabels=475569&dates=94A3B8">
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=SCP619&theme=dark&background=030712&stroke=0D9488&ring=10B981&fire=34D399&currStreakNum=10B981&currStreakLabel=94A3B8&sideNums=94A3B8&sideLabels=94A3B8&dates=6B7280" />
   </picture>
 </p>
 
