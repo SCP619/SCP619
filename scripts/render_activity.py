@@ -166,7 +166,7 @@ def render(counts, levels, light=False):
     # One annual summary card, from the exact counts used above.
     parts.append(f'<rect x="240" y="661" width="720" height="154" rx="16" fill="{panel}" stroke="{grid}"/>')
     parts.append(text(600, 692, "GITHUB STATS", 16, muted, 700, "middle", 'letter-spacing="2"'))
-    for x, value, label in [(370, f"{total:,}", "TOTAL CONTRIBUTIONS"), (600, active, "ACTIVE DAYS"), (830, longest, "LONGEST STREAK")]:
+    for x, value, label in [(370, f"{total:,}", "TOTAL CONTRIBUTIONS"), (600, current, "CURRENT STREAK"), (830, longest, "LONGEST STREAK")]:
         parts.append(text(x, 756, value, 43, green, 800, "middle"))
         parts.append(text(x, 784, label, 13, muted, 700, "middle", 'letter-spacing="1"'))
     parts.append('</g></svg>')
