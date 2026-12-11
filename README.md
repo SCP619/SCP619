@@ -141,11 +141,13 @@ Dean's Honour List 2025–2026 · Thematic module in Health Technology
 ## GitHub Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=030712&color=94A3B8&line=10B981&point=34D399&area_color=0D9488&area=true&hide_border=true&radius=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=FFFFFF&color=475569&line=0D9488&point=10B981&area_color=E6FFFA&area=true&hide_border=true&radius=12">
-    <img alt="Contribution activity graph" src="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=030712&color=94A3B8&line=10B981&point=34D399&area_color=0D9488&area=true&hide_border=true&radius=12" width="100%" />
-  </picture>
+  <a href="https://github.com/SCP619">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:default/SCP619">
+      <source media="(prefers-color-scheme: light)" srcset="https://ghchart.xqsit94.in/SCP619">
+      <img alt="Shaktiman Choudhury GitHub contribution calendar" src="https://ghchart.xqsit94.in/SCP619" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
