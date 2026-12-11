@@ -433,26 +433,37 @@
       <text x="518" y="320" fill="#0F172A" font-size="14" class="font-sans">Focus: <tspan fill="#0F172A" font-weight="500">AI Agents, Computer Vision, Bio-signals &amp; Data Pipelines</tspan></text>
     </g>
 
-    <!-- 4. Resume -->
+    <!-- 4. Portfolio -->
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.95s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="0,8" to="0,0" dur="0.4s" begin="2.95s" fill="freeze" />
       <!-- Globe Icon -->
-      <svg viewBox="0 0 24 24" x="490" y="337" width="16" height="16">
+      <svg viewBox="0 0 24 24" x="490" y="329" width="16" height="16">
         <path stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
       </svg>
-      <text x="518" y="350" fill="#475569" font-size="14" class="font-sans">Resume: <tspan fill="#0F766E" font-weight="500" style="text-decoration: underline; cursor: pointer;">scp619.github.io</tspan></text>
+      <text x="518" y="342" fill="#475569" font-size="14" class="font-sans">Portfolio: <tspan fill="#0F766E" font-weight="500" style="text-decoration: underline; cursor: pointer;">scp619.github.io/Shaktiman-Choudhury-Portfolio-Website/</tspan></text>
     </g>
 
-    <!-- 5. Email -->
+    <!-- 5. Resume -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.95s" fill="freeze" />
+      <animateTransform attributeName="transform" type="translate" from="0,8" to="0,0" dur="0.4s" begin="2.95s" fill="freeze" />
+      <!-- Globe Icon -->
+      <svg viewBox="0 0 24 24" x="490" y="356" width="16" height="16">
+        <path stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+      </svg>
+      <text x="518" y="369" fill="#475569" font-size="14" class="font-sans">Resume: <tspan fill="#0F766E" font-weight="500" style="text-decoration: underline; cursor: pointer;">scp619.github.io</tspan></text>
+    </g>
+
+    <!-- 6. Email -->
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="3.1s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="0,8" to="0,0" dur="0.4s" begin="3.1s" fill="freeze" />
       <!-- Mail Icon -->
-      <svg viewBox="0 0 24 24" x="490" y="367" width="16" height="16">
+      <svg viewBox="0 0 24 24" x="490" y="383" width="16" height="16">
         <path stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm0 4l8 5 8-5"/>
       </svg>
-      <text x="518" y="380" fill="#475569" font-size="14" class="font-sans">Email: <tspan fill="#10B981" font-weight="500" style="text-decoration: underline; cursor: pointer;">priyoshaktiman@gmail.com</tspan></text>
+      <text x="518" y="396" fill="#475569" font-size="14" class="font-sans">Email: <tspan fill="#10B981" font-weight="500" style="text-decoration: underline; cursor: pointer;">priyoshaktiman@gmail.com</tspan></text>
     </g>
 
     <!-- TECH STACK Badges (staggered cascade starts at 3.3s) -->

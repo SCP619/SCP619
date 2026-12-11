@@ -8,6 +8,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://scp619.github.io/Shaktiman-Choudhury-Portfolio-Website/"><img src="https://img.shields.io/badge/Portfolio-View_site-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://scp619.github.io"><img src="https://img.shields.io/badge/Resume-scp619.github.io-0D9488?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/shaktiman-choudhury"><img src="https://img.shields.io/badge/LinkedIn-shaktiman--choudhury-10B981?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:priyoshaktiman@gmail.com"><img src="https://img.shields.io/badge/Email-priyoshaktiman%40gmail.com-34D399?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -41,6 +42,7 @@ I care about numbers you can trust: every rate with its denominator, every model
 | 🏒 **[PuckLights](https://github.com/SCP619/Pucklights_App)** | Real-time computer-vision pipeline that detects goals and saves in live or recorded ice-hockey footage and cuts them into highlight reels in a cross-platform app. I led the systems work: live-speed inference on a single RTX 3060, parallelised across concurrent streams and users. | PyTorch · Ultralytics · SlowFast · OpenCV · Hugging Face · FastAPI · Flutter |
 | 🫀 **[Bio-signal Synthesis (ECG / PPG)](https://github.com/SCP619/Health-wearables-analytics_synthetic-data-generation)** | Synthetic ECG and PPG generator with sinus rhythm, atrial fibrillation, ST elevation and configurable noise, plus a heart-rate extraction algorithm for raw ECG scored by MAE ([competition](https://github.com/SCP619/Health-wearables-competition)). | NumPy · SciPy Signal · WFDB |
 | 🎥 **[RGB + NIR Sensor-Fusion Segmentation](https://github.com/SCP619/Computer-Vision-and-Sensor_Fusion-Comparision-between-single-stream-and-dual-stream)** | Dual-stream semantic segmentation that fuses RGB and near-infrared input, compared with single-stream baselines (87.7% test accuracy for fusion vs 87.4% for RGB only and 84.7% for NIR only). | PyTorch · torchvision · OpenCV |
+| 🛠️ **[Portfolio Studio](https://scp619.github.io/Shaktiman-Choudhury-Portfolio-Website/)** | A private editor for updating my portfolio and résumé. It manages projects, case studies, certifications and media, with previews and publishing to both public sites through GitHub Pages. | Python · JavaScript · GitHub Codespaces · GitHub Pages |
 
 <details>
 <summary><b>More work</b></summary>
