@@ -150,9 +150,9 @@ Dean's Honour List 2025–2026 · Thematic module in Health Technology
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.dev/api/card?username=SCP619&bg=030712&title_color=10B981&text=94A3B8&icon_color=34D399&border_color=0D9488">
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.dev/api/card?username=SCP619&bg=FFFFFF&title_color=0D9488&text=475569&icon_color=10B981&border_color=E2E8F0">
-    <img alt="GitHub stats" src="https://ghstats.dev/api/card?username=SCP619&bg=030712&title_color=10B981&text=94A3B8&icon_color=34D399&border_color=0D9488" width="48%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=SCP619&show_icons=true&bg_color=030712&title_color=10B981&text_color=94A3B8&icon_color=34D399&border_color=0D9488">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=SCP619&show_icons=true&bg_color=FFFFFF&title_color=0D9488&text_color=475569&icon_color=10B981&border_color=E2E8F0">
+    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=SCP619&show_icons=true&bg_color=030712&title_color=10B981&text_color=94A3B8&icon_color=34D399&border_color=0D9488" width="48%" />
   </picture>
 </p>
 
