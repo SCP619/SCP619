@@ -1,0 +1,44 @@
+name: Update profile activity charts
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/render_activity.py
+      - .github/workflows/activity-charts.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-charts
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render charts from GitHub contributions
+        run: python3 scripts/render_activity.py --output "$RUNNER_TEMP/activity"
+      - name: Publish chart assets
+        run: |
+          git config user.name "SHAKTIMAN CHOUDHURY"
+          git config user.email "priyoshaktiman@gmail.com"
+          if git ls-remote --exit-code origin refs/heads/activity-charts >/dev/null; then
+            git fetch origin activity-charts
+            git switch -C activity-charts origin/activity-charts
+          else
+            git switch -c activity-charts
+          fi
+          mkdir -p assets/activity
+          cp "$RUNNER_TEMP/activity/"*.svg assets/activity/
+          git add assets/activity
+          if ! git diff --cached --quiet; then
+            git commit -m "Update contribution charts"
+            git push origin HEAD:activity-charts
+          fi
