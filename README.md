@@ -142,25 +142,25 @@ Dean's Honour List 2025–2026 · Thematic module in Health Technology
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=030712&color=94A3B8&line=10B981&point=34D399&area_color=0D9488&area=true&hide_border=true&radius=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=FFFFFF&color=475569&line=0D9488&point=10B981&area_color=E6FFFA&area=true&hide_border=true&radius=12">
-    <img alt="Contribution activity graph" src="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=030712&color=94A3B8&line=10B981&point=34D399&area_color=0D9488&area=true&hide_border=true&radius=12" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=030712&color=94A3B8&line=10B981&point=34D399&area_color=0D9488&area=true&hide_border=true&radius=12&v=combined-20261211-1915">
+    <source media="(prefers-color-scheme: light)" srcset="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=FFFFFF&color=475569&line=0D9488&point=10B981&area_color=E6FFFA&area=true&hide_border=true&radius=12&v=combined-20261211-1915">
+    <img alt="Contribution activity graph" src="https://activity-graph.vercel.app/graph?username=SCP619&bg_color=030712&color=94A3B8&line=10B981&point=34D399&area_color=0D9488&area=true&hide_border=true&radius=12&v=combined-20261211-1915" width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/activity?user=SCP619&theme=dark&palette=forest&style=blocks&motion=0">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/activity?user=SCP619&theme=light&palette=forest&style=blocks&motion=0">
-    <img alt="Shaktiman Choudhury GitHub contribution calendar" src="https://github-stats-livid-three.vercel.app/activity?user=SCP619&theme=light&palette=forest&style=blocks&motion=0" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://contribkit.app/user/scp619.svg?palette=github&v=combined-20261211-1915">
+    <source media="(prefers-color-scheme: light)" srcset="https://contribkit.app/user/scp619.svg?palette=github&v=combined-20261211-1915">
+    <img alt="Shaktiman Choudhury GitHub contribution calendar" src="https://contribkit.app/user/scp619.svg?palette=github&v=combined-20261211-1915" width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/streak?user=SCP619&theme=dark&palette=forest&motion=0">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/streak?user=SCP619&theme=light&palette=forest&motion=0">
-    <img alt="GitHub contribution stats" src="https://github-stats-livid-three.vercel.app/streak?user=SCP619&theme=dark&palette=forest&motion=0" width="48%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/streak?user=SCP619&theme=dark&palette=forest&motion=0&v=combined-20261211-1915">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/streak?user=SCP619&theme=light&palette=forest&motion=0&v=combined-20261211-1915">
+    <img alt="GitHub contribution stats" src="https://github-stats-livid-three.vercel.app/streak?user=SCP619&theme=dark&palette=forest&motion=0&v=combined-20261211-1915" width="48%" />
   </picture>
 </p>
 
