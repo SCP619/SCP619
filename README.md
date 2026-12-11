@@ -150,9 +150,9 @@ Dean's Honour List 2025–2026 · Thematic module in Health Technology
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:default/SCP619">
-    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.xqsit94.in/SCP619">
-    <img alt="Shaktiman Choudhury GitHub contribution calendar" src="https://ghchart.xqsit94.in/SCP619" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/activity?user=SCP619&theme=dark&palette=forest&style=blocks&motion=0">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/activity?user=SCP619&theme=light&palette=forest&style=blocks&motion=0">
+    <img alt="Shaktiman Choudhury GitHub contribution calendar" src="https://github-stats-livid-three.vercel.app/activity?user=SCP619&theme=light&palette=forest&style=blocks&motion=0" width="100%" />
   </picture>
 </p>
 
