@@ -8,7 +8,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://scp619.github.io/Shaktiman-Choudhury-Portfolio-Website/"><img src="https://img.shields.io/badge/Portfolio-View_site-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://shaktimanchoudhury.dev/"><img src="https://img.shields.io/badge/Portfolio-View_site-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://scp619.github.io"><img src="https://img.shields.io/badge/Resume-scp619.github.io-0D9488?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/shaktiman-choudhury"><img src="https://img.shields.io/badge/LinkedIn-shaktiman--choudhury-10B981?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:priyoshaktiman@gmail.com"><img src="https://img.shields.io/badge/Email-priyoshaktiman%40gmail.com-34D399?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
