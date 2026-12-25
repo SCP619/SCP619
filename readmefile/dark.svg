@@ -438,7 +438,7 @@
       <svg viewBox="0 0 24 24" x="490" y="329" width="16" height="16">
         <path stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
       </svg>
-      <text x="518" y="342" fill="#94A3B8" font-size="14" class="font-sans">Portfolio: <tspan fill="#10B981" font-weight="500" style="text-decoration: underline; cursor: pointer;">scp619.github.io/Shaktiman-Choudhury-Portfolio-Website/</tspan></text>
+      <text x="518" y="342" fill="#94A3B8" font-size="14" class="font-sans">Portfolio: <tspan fill="#10B981" font-weight="500" style="text-decoration: underline; cursor: pointer;">shaktimanchoudhury.dev</tspan></text>
     </g>
 
     <!-- 5. Resume -->
