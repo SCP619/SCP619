@@ -401,9 +401,9 @@
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.5s" fill="freeze" />
       <animateTransform attributeName="transform" type="translate" from="0,8" to="0,0" dur="0.4s" begin="2.5s" fill="freeze" />
-      <!-- Pin Icon -->
+      <!-- Finnish flag -->
       <svg viewBox="0 0 24 24" x="490" y="247" width="16" height="16">
-        <path stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+        <g transform="translate(0 4.6667) scale(1.333333)"><rect width="18" height="11" fill="#FFFFFF"/><path d="M5 0h3v11H5zM0 4h18v3H0z" fill="#002F6C"/></g>
       </svg>
       <text x="518" y="260" fill="#94A3B8" font-size="14" class="font-sans">Location: <tspan fill="#F8FAFC" font-weight="500">Turku, Finland</tspan></text>
     </g>
