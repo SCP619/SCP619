@@ -26,7 +26,7 @@ For my master’s thesis, I’m working on how to create realistic synthetic ima
 - 🔭 **Currently:** MSc thesis on synthetic image dataset generation
 - 🤖 **Building:** Private, local-first AI agents (Ollama, RAG, n8n) for real workflows
 - 🫀 **Also into:** Bio-signal processing and health wearables
-- 🇫🇮 **Based in:** Turku, Finland, with a Finnish residence and work permit
+- <img src="readmefile/finland.svg" alt="Finnish flag" width="18" height="11"> **Based in:** Turku, Finland, with a Finnish residence and work permit
 - 💼 **Open to:** Part-time roles alongside studies now, full-time from mid-2027
 - 🗣️ **Languages:** Bengali (native), English (C1–C2), Finnish (learning)
 
